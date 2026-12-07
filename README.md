@@ -2,6 +2,10 @@
 
 # Laravel Rust CCPA Risk Assessments
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ccpa-risk-assessments?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ccpa-risk-assessments/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ccpa-risk-assessments/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ccpa-risk-assessments/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-ccpa-risk-assessments?style=flat-square)](LICENSE.md)
+
 CCPA/CPRA risk assessments (CCPA Regulations §§7150-7157) for [Laravel for Rust](https://laravel.com/rust): describe a processing activity's purpose and necessity, score its risks (likelihood x impact, 1 to 3, with LINDDUN threats) before and after the safeguards, record the reviewers' opinion (§7152), approve it, review it at least every three years (§7155) and record when it was submitted to the California Privacy Protection Agency (§7157). `candidates()` lists the processing activities of [laravel-rust-ccpa-notices](https://github.com/jeffersongoncalves/laravel-rust-ccpa-notices) that present a significant risk (§7150(b)): selling or sharing personal information, or processing sensitive personal information.
 
 Rust port of [jeffersongoncalves/laravel-ccpa-risk-assessments](https://github.com/jeffersongoncalves/laravel-ccpa-risk-assessments).
