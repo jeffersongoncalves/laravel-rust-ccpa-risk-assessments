@@ -1,0 +1,20 @@
+[package]
+name = "laravel-rust-ccpa-risk-assessments"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "CCPA/CPRA risk assessments for Laravel for Rust: scored risks with LINDDUN threats and residual risk, reviewer opinion, approval, review every three years, CPPA submission and candidates that need one"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-ccpa-risk-assessments"
+keywords = ["laravel", "ccpa", "cpra", "risk-assessment", "privacy"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-ccpa = { git = "https://github.com/jeffersongoncalves/laravel-rust-ccpa" }
+laravel-rust-ccpa-notices = { git = "https://github.com/jeffersongoncalves/laravel-rust-ccpa-notices" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
