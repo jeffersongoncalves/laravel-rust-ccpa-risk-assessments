@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-ccpa-risk-assessments"
+name = "jeffersongoncalves-laravel-rust-ccpa-risk-assessments"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -8,10 +8,13 @@ license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-ccpa-risk-assessments"
 keywords = ["laravel", "ccpa", "cpra", "risk-assessment", "privacy"]
 
+[lib]
+name = "laravel_rust_ccpa_risk_assessments"
+
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
-laravel-rust-ccpa = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-ccpa" }
-laravel-rust-ccpa-notices = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-ccpa-notices" }
+jeffersongoncalves-laravel-rust-ccpa = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-ccpa" }
+jeffersongoncalves-laravel-rust-ccpa-notices = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-ccpa-notices" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
