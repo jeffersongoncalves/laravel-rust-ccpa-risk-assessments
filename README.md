@@ -18,9 +18,9 @@ Rust port of [jeffersongoncalves/laravel-ccpa-risk-assessments](https://github.c
 
 ```toml
 [dependencies]
-laravel-rust-ccpa = { git = "https://github.com/jeffersongoncalves/laravel-rust-ccpa" }
-laravel-rust-ccpa-notices = { git = "https://github.com/jeffersongoncalves/laravel-rust-ccpa-notices" }
-laravel-rust-ccpa-risk-assessments = { git = "https://github.com/jeffersongoncalves/laravel-rust-ccpa-risk-assessments" }
+laravel-rust-ccpa = "0.1"
+laravel-rust-ccpa-notices = "0.1"
+laravel-rust-ccpa-risk-assessments = "0.1"
 ```
 
 ```rust
